@@ -1,3 +1,5 @@
+https://kivibubi.github.io/CSND-Audio-Effect-Tool/
+
 # Sound Effects Studio
 
 A single-file, browser-based audio effects workstation. Load an audio file or record from your microphone, shape the sound with real-time effects, and export the result in the format of your choice — all processing happens locally in your browser, with no server and no uploads.
